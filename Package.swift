@@ -28,7 +28,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
-      exact: "13.7.0"
+      exact: "13.7.1"
     ),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -48,7 +48,7 @@ let package = Package(
     .binaryTarget(
       name: "AppLovinAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/applovin/AppLovinAdapter-13.7.0.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/applovin/AppLovinAdapter-13.7.1.0.zip",
       checksum: "91f17c49af7f9c0e4b6fda026befb0096c0eefe4394697eabc7708b12f51ea59"
     ),
   ]
