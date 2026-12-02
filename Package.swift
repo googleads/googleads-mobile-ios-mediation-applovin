@@ -49,7 +49,7 @@ let package = Package(
       name: "AppLovinAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/applovin/AppLovinAdapter-13.7.1.0.zip",
-      checksum: "91f17c49af7f9c0e4b6fda026befb0096c0eefe4394697eabc7708b12f51ea59"
+      checksum: "0029de5fb74db122206f90c76914d764fc08d3ddc06bf7f683dcfc4d381852f5"
     ),
   ]
 )
